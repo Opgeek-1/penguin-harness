@@ -43,7 +43,7 @@
     "access": "public"
   },
   "scripts": {
-    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "typecheck": "pnpm --filter @prismshadow/penguin-server gen:ifaces && tsc --noEmit -p tsconfig.json",
     "test": "vitest run",
     "build": "node ../../scripts/gen-ifaces.mjs --project tsconfig.server.json --sources src --out ifaces.json && tsup"
   },
